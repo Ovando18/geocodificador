@@ -1,0 +1,6 @@
+Cliente;Logradouro;Nº;Bairro;Município;UF;CEP
+Loja Centro;Av. Afonso Pena;1206;Centro;Campo Grande;MS;79002-070
+Escritório;R. Dr. Arthur Jorge;1000;Centro;Campo Grande;MS;
+Filial SP;Av. Paulista;1578;Bela Vista;São Paulo;SP;01310-200
+Depósito;Rua Inexistente Fulano de Tal;S/N;Jd. dos Estados;Campo Grande;MS;
+Teste ruim;xyz;;;Cidadeinventada;MS;

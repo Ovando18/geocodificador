@@ -1,0 +1,5 @@
+# Site estático: o Netlify publica a pasta raiz como está (sem build).
+[build]
+  publish = "."
+  # Etapa 2: a função que esconde a chave do Google ficará aqui.
+  functions = "netlify/functions"
